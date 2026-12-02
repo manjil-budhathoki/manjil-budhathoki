@@ -2,23 +2,17 @@
 
 # Namaste, I'm Manjil 👋
 
-<a href="https://github.com/manjil-budhathoki">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=480&lines=Computer+Science+%26+AI+Student;ML+%C2%B7+Backend+%C2%B7+Document+AI;Building+useful+tools+for+Nepal+%F0%9F%87%B3%F0%9F%87%B5" alt="Typing intro" />
-</a>
+**Computer Science & AI Student · Kathmandu, Nepal**
 
-[LinkedIn](https://www.linkedin.com/in/manjil-budhathoki/) ·
-[Email](mailto:manjilbbudhathoki@gmail.com)
-
-</div>
-
-<details>
-<summary><b>👀 Click to know me quickly</b></summary>
+I build software at the intersection of machine learning, backend systems, and document AI.
 
 <br>
 
-- 📍 Kathmandu, Nepal
-- 🔭 Working on OCR and document understanding
-- 🌱 Interested in computer vision and ML systems
-- 💬 Ask me about machine learning, APIs, or Nepali OCR
+<a href="https://www.linkedin.com/in/manjil-budhathoki/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:manjilbbudhathoki@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-</details>
+</div>
