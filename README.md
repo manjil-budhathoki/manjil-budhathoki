@@ -1,55 +1,24 @@
 <div align="center">
 
-# Manjil Budhathoki
+# Namaste, I'm Manjil 👋
 
-**Computer Science & AI Student**  
-Kathmandu, Nepal
+<a href="https://github.com/manjil-budhathoki">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=480&lines=Computer+Science+%26+AI+Student;ML+%C2%B7+Backend+%C2%B7+Document+AI;Building+useful+tools+for+Nepal+%F0%9F%87%B3%F0%9F%87%B5" alt="Typing intro" />
+</a>
 
 [LinkedIn](https://www.linkedin.com/in/manjil-budhathoki/) ·
-[GitHub](https://github.com/manjil-budhathoki) ·
 [Email](mailto:manjilbbudhathoki@gmail.com)
 
 </div>
 
----
-
-### Abstract
-
-I build software at the intersection of **machine learning, backend systems, and document AI**. My work focuses on turning ideas into usable tools, from preparing data and evaluating models to building APIs and documenting the results.
-
-**Interests:** Document understanding · Computer vision · ML systems · Practical applications for Nepal
-
-### Selected Work
-
-| Project | Focus |
-| :--- | :--- |
-| [Synthetic DEMAT OCR Dataset Generator](https://github.com/manjil-budhathoki/synthetic-demat-ocr-dataset) | Synthetic Nepali documents and labels for OCR experiments |
-| [Document Detection System](https://github.com/manjil-budhathoki/document-detection) | Detecting elements in identity and financial documents |
-| [Online Shopper Predictor API](https://github.com/manjil-budhathoki/online-shopper-prediction-api) | Data processing, model training, experiment tracking, and API serving |
-| [Paisa · Expense Tracker](https://github.com/manjil-budhathoki/expense-tracker) | Full-stack expense and savings tracking |
-
-### Technical Stack
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="34" height="34" />
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="34" height="34" />
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="34" height="34" />
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="34" height="34" />
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="34" height="34" />
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="34" height="34" />
-&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="34" height="34" />
-
-</div>
+<details>
+<summary><b>👀 Click to know me quickly</b></summary>
 
 <br>
 
-<div align="center">
-<sub>Building, testing, and documenting one project at a time.</sub>
-</div>
+- 📍 Kathmandu, Nepal
+- 🔭 Working on OCR and document understanding
+- 🌱 Interested in computer vision and ML systems
+- 💬 Ask me about machine learning, APIs, or Nepali OCR
+
+</details>
